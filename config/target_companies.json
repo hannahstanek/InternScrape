@@ -1,10 +1,215 @@
 {
   "schema_version": "1.0",
-  "_comment": "Sanitized starter config. Add tracked companies locally before running discovery workflows.",
   "expansion_rules": {
     "aggregator_mention_threshold": 3,
     "auto_activate": false,
     "pending_review_tier": "pending_review"
   },
-  "companies": []
+  "companies": [
+    {
+      "company_id": "google",
+      "display_name": "Google",
+      "active": true,
+      "tier": 1,
+      "ats_platform": "custom",
+      "careers_url": "https://careers.google.com/jobs/results/?q=intern&employment_type=INTERN",
+      "notes": "Custom ATS — browser agent required"
+    },
+    {
+      "company_id": "meta",
+      "display_name": "Meta",
+      "active": true,
+      "tier": 1,
+      "ats_platform": "custom",
+      "careers_url": "https://www.metacareers.com/jobs?q=intern&teams%5B0%5D=Internship%20%26%20New%20Grad",
+      "notes": "Custom ATS — browser agent required"
+    },
+    {
+      "company_id": "amazon",
+      "display_name": "Amazon",
+      "active": true,
+      "tier": 1,
+      "ats_platform": "custom",
+      "careers_url": "https://www.amazon.jobs/en/search?base_query=intern&category%5B%5D=software-development",
+      "notes": "Custom ATS — browser agent required"
+    },
+    {
+      "company_id": "apple",
+      "display_name": "Apple",
+      "active": true,
+      "tier": 1,
+      "ats_platform": "custom",
+      "careers_url": "https://jobs.apple.com/en-us/search?search=intern&sort=Latest",
+      "notes": "Custom ATS — browser agent required"
+    },
+    {
+      "company_id": "microsoft",
+      "display_name": "Microsoft",
+      "active": true,
+      "tier": 1,
+      "ats_platform": "custom",
+      "careers_url": "https://jobs.careers.microsoft.com/global/en/search?q=intern&lc=United%20States&l=en_us&pg=1&pgSz=20&o=Relevance&flt=true",
+      "notes": "Custom ATS — browser agent required"
+    },
+    {
+      "company_id": "netflix",
+      "display_name": "Netflix",
+      "active": true,
+      "tier": 1,
+      "ats_platform": "custom",
+      "careers_url": "https://jobs.netflix.com/search?q=intern",
+      "notes": "Custom ATS — browser agent required"
+    },
+    {
+      "company_id": "crowdstrike",
+      "display_name": "CrowdStrike",
+      "active": true,
+      "tier": 1,
+      "ats_platform": "greenhouse",
+      "careers_url": "https://boards-api.greenhouse.io/v1/boards/crowdstrike/jobs?content=true"
+    },
+    {
+      "company_id": "paloaltonetworks",
+      "display_name": "Palo Alto Networks",
+      "active": true,
+      "tier": 1,
+      "ats_platform": "workday",
+      "careers_url": "https://jobs.paloaltonetworks.com/en-US/search?q=intern",
+      "notes": "Workday — browser agent required"
+    },
+    {
+      "company_id": "cloudflare",
+      "display_name": "Cloudflare",
+      "active": true,
+      "tier": 2,
+      "ats_platform": "greenhouse",
+      "careers_url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs?content=true"
+    },
+    {
+      "company_id": "databricks",
+      "display_name": "Databricks",
+      "active": true,
+      "tier": 2,
+      "ats_platform": "greenhouse",
+      "careers_url": "https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true"
+    },
+    {
+      "company_id": "stripe",
+      "display_name": "Stripe",
+      "active": true,
+      "tier": 2,
+      "ats_platform": "greenhouse",
+      "careers_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true"
+    },
+    {
+      "company_id": "openai",
+      "display_name": "OpenAI",
+      "active": true,
+      "tier": 1,
+      "ats_platform": "greenhouse",
+      "careers_url": "https://boards-api.greenhouse.io/v1/boards/openai/jobs?content=true"
+    },
+    {
+      "company_id": "anthropic",
+      "display_name": "Anthropic",
+      "active": true,
+      "tier": 1,
+      "ats_platform": "greenhouse",
+      "careers_url": "https://boards-api.greenhouse.io/v1/boards/anthropic/jobs?content=true"
+    },
+    {
+      "company_id": "sentinelone",
+      "display_name": "SentinelOne",
+      "active": true,
+      "tier": 2,
+      "ats_platform": "greenhouse",
+      "careers_url": "https://boards-api.greenhouse.io/v1/boards/sentinelone/jobs?content=true"
+    },
+    {
+      "company_id": "okta",
+      "display_name": "Okta",
+      "active": true,
+      "tier": 2,
+      "ats_platform": "greenhouse",
+      "careers_url": "https://boards-api.greenhouse.io/v1/boards/okta/jobs?content=true"
+    },
+    {
+      "company_id": "cisco",
+      "display_name": "Cisco",
+      "active": true,
+      "tier": 2,
+      "ats_platform": "workday",
+      "careers_url": "https://jobs.cisco.com/jobs/SearchJobs/intern?21178=%5B169482%5D&21178_format=6020&listFilterMode=1",
+      "notes": "Workday — browser agent required"
+    },
+    {
+      "company_id": "ibm",
+      "display_name": "IBM",
+      "active": true,
+      "tier": 2,
+      "ats_platform": "custom",
+      "careers_url": "https://www.ibm.com/careers/search?field_keyword_08[]=intern",
+      "notes": "Custom ATS — browser agent required"
+    },
+    {
+      "company_id": "salesforce",
+      "display_name": "Salesforce",
+      "active": true,
+      "tier": 2,
+      "ats_platform": "custom",
+      "careers_url": "https://careers.salesforce.com/en/jobs/?search=intern&team=Intern",
+      "notes": "Custom ATS — browser agent required"
+    },
+    {
+      "company_id": "linuxfoundation",
+      "display_name": "The Linux Foundation",
+      "active": true,
+      "tier": 2,
+      "ats_platform": "lever",
+      "careers_url": "https://api.lever.co/v0/postings/linuxfoundation?mode=json"
+    },
+    {
+      "company_id": "cohere",
+      "display_name": "Cohere",
+      "active": true,
+      "tier": 2,
+      "ats_platform": "greenhouse",
+      "careers_url": "https://boards-api.greenhouse.io/v1/boards/cohere/jobs?content=true"
+    },
+    {
+      "company_id": "plaid",
+      "display_name": "Plaid",
+      "active": true,
+      "tier": 2,
+      "ats_platform": "greenhouse",
+      "careers_url": "https://boards-api.greenhouse.io/v1/boards/plaid/jobs?content=true"
+    },
+    {
+      "company_id": "zscaler",
+      "display_name": "Zscaler",
+      "active": true,
+      "tier": 2,
+      "ats_platform": "workday",
+      "careers_url": "https://www.zscaler.com/careers/search-jobs?term=intern",
+      "notes": "Workday — browser agent required"
+    },
+    {
+      "company_id": "fortinet",
+      "display_name": "Fortinet",
+      "active": true,
+      "tier": 2,
+      "ats_platform": "workday",
+      "careers_url": "https://www.fortinet.com/corporate/careers/job-openings?q=intern",
+      "notes": "Workday — browser agent required"
+    },
+    {
+      "company_id": "nvidia",
+      "display_name": "NVIDIA",
+      "active": true,
+      "tier": 1,
+      "ats_platform": "custom",
+      "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/jobs?q=intern",
+      "notes": "Workday custom — browser agent required"
+    }
+  ]
 }

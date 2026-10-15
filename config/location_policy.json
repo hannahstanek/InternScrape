@@ -1,8 +1,39 @@
 {
   "schema_version": "1.0",
-  "_comment": "Sanitized starter config. Populate location labels locally before running production workflows.",
-  "remote_labels": [],
-  "preferred_location_labels": [],
+  "remote_labels": [
+    "remote",
+    "work from home",
+    "wfh",
+    "distributed",
+    "anywhere",
+    "fully remote",
+    "remote-first",
+    "remote first",
+    "virtual",
+    "telecommute",
+    "home office"
+  ],
+  "san_antonio_metro_labels": [
+    "san antonio",
+    "san antonio, tx",
+    "san antonio, texas",
+    "schertz",
+    "new braunfels",
+    "boerne",
+    "converse, tx"
+  ],
+  "austin_metro_labels": [
+    "austin",
+    "austin, tx",
+    "austin, texas",
+    "round rock",
+    "cedar park",
+    "pflugerville",
+    "georgetown, tx",
+    "kyle, tx",
+    "buda, tx",
+    "dripping springs"
+  ],
   "hybrid_policy": "allowed_if_location_matches",
   "normalized_values": {
     "remote": "remote",
@@ -10,7 +41,33 @@
     "unknown": "unknown",
     "rejected": "rejected"
   },
-  "hard_reject_if_only": [],
-  "ambiguous_triggers": [],
+  "hard_reject_if_only": [
+    "new york",
+    "nyc",
+    "seattle",
+    "san francisco",
+    "sf, ca",
+    "san jose, ca",
+    "los angeles",
+    "chicago",
+    "boston",
+    "denver",
+    "atlanta",
+    "washington, dc",
+    "raleigh",
+    "dallas",
+    "houston"
+  ],
+  "ambiguous_triggers": [
+    "united states",
+    "us",
+    "usa",
+    "nationwide",
+    "north america",
+    "multiple locations",
+    "various locations",
+    "hybrid",
+    "flexible"
+  ],
   "ambiguous_policy": "needs_attention"
 }

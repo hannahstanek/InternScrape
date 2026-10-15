@@ -1,13 +1,173 @@
 {
   "schema_version": "1.0",
-  "_comment": "Sanitized starter config. Fill in the role terms and scoring rules locally.",
-  "require_term": [],
-  "require_type": [],
-  "global_exclusions": [],
-  "role_families": {},
+  "require_term": [
+    "fall 2026",
+    "fall2026",
+    "2026 fall",
+    "2026 intern",
+    "intern 2026",
+    "summer/fall 2026",
+    "fall semester 2026",
+    "2026"
+  ],
+  "require_type": [
+    "intern",
+    "internship",
+    "co-op",
+    "coop",
+    "co op"
+  ],
+  "global_exclusions": [
+    "senior",
+    "staff",
+    "principal",
+    "lead",
+    "director",
+    "vp ",
+    "vice president",
+    "manager",
+    "head of",
+    "full-time",
+    "full time",
+    "fulltime",
+    "permanent",
+    "part-time"
+  ],
+  "role_families": {
+    "security": {
+      "title_keywords": [
+        "security",
+        "cybersecurity",
+        "cyber security",
+        "infosec",
+        "information security",
+        "soc",
+        "threat",
+        "vulnerability",
+        "penetration",
+        "pentest",
+        "red team",
+        "blue team",
+        "incident response",
+        "malware",
+        "forensics",
+        "siem",
+        "grc",
+        "compliance",
+        "risk",
+        "identity",
+        "iam",
+        "zero trust",
+        "devsecops",
+        "appsec",
+        "application security",
+        "cloud security",
+        "network security",
+        "security operations",
+        "security analyst",
+        "security engineer"
+      ],
+      "exclusions": []
+    },
+    "ai_ml": {
+      "title_keywords": [
+        "machine learning",
+        "ml engineer",
+        "ai engineer",
+        "artificial intelligence",
+        "deep learning",
+        "nlp",
+        "natural language",
+        "computer vision",
+        "data science",
+        "data scientist",
+        "data engineer",
+        "research scientist",
+        "applied scientist",
+        "llm",
+        "generative ai",
+        "gen ai",
+        "ml ops",
+        "mlops",
+        "ai/ml",
+        "ai research",
+        "ml research",
+        "reinforcement learning",
+        "model",
+        "neural"
+      ],
+      "exclusions": []
+    },
+    "product_management": {
+      "title_keywords": [
+        "product manager",
+        "product management",
+        "product intern",
+        "pm intern",
+        "associate pm",
+        "apm",
+        "technical product",
+        "product analyst",
+        "product operations"
+      ],
+      "exclusions": []
+    },
+    "technical_business": {
+      "title_keywords": [
+        "solutions engineer",
+        "sales engineer",
+        "technical account",
+        "customer success",
+        "business analyst",
+        "technical analyst",
+        "strategy",
+        "operations",
+        "program manager",
+        "technical program",
+        "tpm",
+        "implementation",
+        "solutions architect",
+        "pre-sales",
+        "presales",
+        "go-to-market",
+        "gtm",
+        "partner engineer",
+        "developer advocate",
+        "developer relations",
+        "devrel"
+      ],
+      "exclusions": [
+        "marketing only",
+        "hr only"
+      ]
+    },
+    "software_engineering": {
+      "title_keywords": [
+        "software engineer",
+        "software developer",
+        "swe",
+        "backend",
+        "frontend",
+        "full stack",
+        "fullstack",
+        "platform engineer",
+        "infrastructure",
+        "devops",
+        "site reliability",
+        "sre",
+        "systems engineer",
+        "embedded",
+        "firmware"
+      ],
+      "exclusions": []
+    }
+  },
   "scoring": {
     "title_match_weight": 10,
     "description_boost_weight": 2,
+    "tier_1_bonus": 15,
+    "tier_2_bonus": 8,
+    "tier_3_bonus": 3,
     "minimum_score_to_eligible": 10
   }
 }
